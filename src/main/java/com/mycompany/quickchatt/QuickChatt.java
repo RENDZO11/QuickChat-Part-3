@@ -287,7 +287,7 @@ public class QuickChatt {
             }
         }
     }
-    //Add QuickChatt messaging application with menu system
+    
     // ════════════════════════════════════════════════════════════
     // JSON FILE HELPERS
     // ════════════════════════════════════════════════════════════
