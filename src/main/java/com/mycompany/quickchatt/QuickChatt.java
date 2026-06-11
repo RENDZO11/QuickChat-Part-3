@@ -287,7 +287,6 @@ public class QuickChatt {
             }
         }
     }
- //Add Registration and Message classes
     // ════════════════════════════════════════════════════════════
     // JSON FILE HELPERS
     // ════════════════════════════════════════════════════════════
